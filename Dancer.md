@@ -363,15 +363,15 @@
   - **CE:** 1
   - **VE**: 0
 - **Notes:**
-  - Merits will increase TP gained by 3 with each merit upgrade, up to a maximum of an additional 15 TP. This additional TP is granted whenever Reverse Flourish is used, and the amount of Finishing Moves consumed has no bearing on this amount.
+  - Merits will increase TP gained by 30 with each merit upgrade, up to a maximum of an additional 150 TP. This additional TP is granted whenever Reverse Flourish is used, and the amount of Finishing Moves consumed has no bearing on this amount.
 
-| Finishing Moves | TP Return | 5/5 Merit Return |
-| :-------------: | :-------: | :--------------: |
-|        1        |    10     |        25        |
-|        2        |    21     |        36        |
-|        3        |    33     |        48        |
-|        4        |    46     |        61        |
-|        5        |    60     |        75        |
+| Finishing Moves |  TP Return  |  5/5 Merit Return  |
+| :-------------: |  :-------:  |  :--------------:  |
+|        1        |     100     |        250         |
+|        2        |     210     |        360         |
+|        3        |     330     |        480         |
+|        4        |     460     |        610         |
+|        5        |     600     |        750         |
 
 #### Building Flourish
 
