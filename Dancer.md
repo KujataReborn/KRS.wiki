@@ -409,7 +409,7 @@
 ### Overview
 
 | Level | Name              |
-| :---: | ----------------- |
+| :---: | :---------------- |
 |  15   | Evasion Bonus     |
 |  20   | Resist Slow       |
 |  20   | Dual Wield        |
@@ -417,6 +417,7 @@
 |  30   | Accuracy Bonus    |
 |  45   | Evasion Bonus II  |
 |  45   | Subtle Blow II    |
+|  55   | Resist Slow II    |
 |  60   | Accuracy Bonus II |
 |  65   | Subtle Blow III   |
 |  75   | Evasion Bonus III |
