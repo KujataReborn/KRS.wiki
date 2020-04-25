@@ -140,7 +140,7 @@
 - **Curing Waltz**
   - **TP Required:** 200
   - **Recast Timer:** 00:00:06
-  - Cures ~69-94~ HP
+  - Cures 69-94 HP
 - **Curing Waltz II**
   - **TP Required:** 350
   - **Recast Timer:** 00:00:08
@@ -455,7 +455,6 @@ Each level of this enhancement increases Building Flourish Accuracy by 2, Attack
   - Saber Dance will overwrite Fan Dance, and Fan Dance will overwrite Saber Dance.
   - Saber Dance does not stack with Double Attack from Warrior sub job, but will stack with any Double Attack from gear.
   - Saber Dance boosts double attack rate to 50% immediately after usage, and it decays to 20% over the next 30 seconds.
-  - Retail Effect: Each upgrade increases effect duration of sambas by 5%. Maximum upgrade 5/5 increases effect duration of sambas by 20%.
 
 #### Fan Dance
 
@@ -468,7 +467,6 @@ Each level of this enhancement increases Building Flourish Accuracy by 2, Attack
   - Cancels any Samba effects currently active upon use.
   - Physical Damage Mitigation is 90% and goes down by 10% with every successfully landed monster attack until reduced to 20% where it will stay for the duration or until recast.
   - Adds +15 Enmity.
-  - Retail Effect: Each upgrade shortens Waltz recast times by 5%. Maximum upgrade 5/5 decreases Waltz recast time by 20%.
 
 #### No Foot Rise
 
