@@ -89,7 +89,7 @@
 - **Duration:** 00:05:00
 - **Enmity:**
   - **CE:** 1
-  - **VE: **300
+  - **VE:** 300
 - **Notes:**
   - Hasso and Seigan do not stack, Hasso will overwrite Seigan and vice-versa.
   - Seigan will only take effect when the player is equipped with a two-handed weapon.
