@@ -1,3 +1,4 @@
+## [Home](https://github.com/KujataReborn/KujataRebornSource/wiki)
 ## Jobs
 * [Warrior](https://github.com/KujataReborn/KujataRebornSource/wiki/Warrior)
 * [Monk](https://github.com/KujataReborn/KujataRebornSource/wiki/Monk)
