@@ -398,17 +398,13 @@ Each level of this enhancement decreases the duration of Bust effects by 10 seco
 
 ### Group 2
 
-#### Snake Eye *
-
-[[Current retail merit upgrade effect removed. Era recast time reducing pending.]](https://github.com/KujataReborn/KujataRebornSource/issues/5)
+#### Snake Eye
 
 - Your next roll will automatically be a 1.
 - **Recast Time:** 0:15:00 (-0:02:30 minutes for every additional merit, reaching 0:05:00 once maxed)
 - **Duration:** 0:01:00 or the next Roll
 
-#### Fold *
-
-[[Current retail merit upgrade effect removed. Era recast time reducing pending.]](https://github.com/KujataReborn/KujataRebornSource/issues/5)
+#### Fold
 
 - Erases one roll or bust effect. Targets self-cast effect with the longest remaining duration.
 - **Recast Time:** 0:15:00 (-0:02:30 minutes for every additional merit, reaching 0:05:00 once maxed)
