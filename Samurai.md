@@ -106,7 +106,7 @@
 - **Enmity:**
 
   - **CE:** 1
-  - **VE: **80
+  - **VE:** 80
 - **Notes:**
   - No matter how much TP the user has when they use their weapon skill with Sekkanoki activated, it will always have a TP modifier of only 1000.
   - Weapon Skills can be affected by Double Attack during Sekkanoki.
@@ -159,7 +159,7 @@ May attack again immediately after missing a target. Zanshin's extra attack has 
 
 - **Tier I:** 15% activation rate.
 - **Tier II:** 25% activation rate.
-- **Tier III:**  35% activation rate.
+- **Tier III:** 35% activation rate.
 - **Tier IV:** 45% activation rate.
 
 ### Demon Killer
