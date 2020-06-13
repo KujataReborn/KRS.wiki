@@ -11,3 +11,4 @@
   * [ENM](https://github.com/KujataReborn/KujataRebornSource/wiki/ENM)
   * [ISNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ISNM)
   * [ANNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ANNM)
+  * [SCNM](https://github.com/KujataReborn/KujataRebornSource/wiki/SCNM)
