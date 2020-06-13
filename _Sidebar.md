@@ -5,7 +5,9 @@
   * [Samurai](https://github.com/KujataReborn/KujataRebornSource/wiki/Samurai)
   * [Corsair](https://github.com/KujataReborn/KujataRebornSource/wiki/Corsair)
   * [Dancer](https://github.com/KujataReborn/KujataRebornSource/wiki/Dancer)
-* **Battlefields**
+* **Content**
   * [BCNM](https://github.com/KujataReborn/KujataRebornSource/wiki/BCNM)
   * [KSNM](https://github.com/KujataReborn/KujataRebornSource/wiki/KSNM)
   * [ENM](https://github.com/KujataReborn/KujataRebornSource/wiki/ENM)
+  * [ISNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ISNM)
+  * [ANNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ANNM)
