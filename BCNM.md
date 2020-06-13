@@ -1,5 +1,7 @@
 ### Cloudy Orb (Level 20)
 
+20 Beastmen's Seals
+
 |         Name         |       Zone       | Members |  Time  | Status |
 | :------------------: | :--------------: | :-----: | :----: | :----: |
 |    Charming Trio     |   Balga's Dais   |    3    | 15 min |   ?    |
@@ -8,6 +10,8 @@
 |    Wings of Fury     | Ghelsba Outpost  |    3    | 15 min |   ?    |
 
 ### Sky Orb (Level 30)
+
+30 Beastmen's Seals
 
 |         Name          |       Zone       | Members |  Time  | Status |
 | :-------------------: | :--------------: | :-----: | :----: | :----: |
@@ -24,6 +28,8 @@
 
 ### Star Orb (Level 40)
 
+40 Beastmen's Seals
+
 |       Name        |       Zone       | Members |  Time  | Status |
 | :---------------: | :--------------: | :-----: | :----: | :----: |
 | Under Observation |   Horlais Peak   |    3    | 15 min |   ?    |
@@ -37,6 +43,8 @@
 
 ### Comet Orb (Level 50)
 
+50 Beastmen's Seals
+
 |           Name            |       Zone       | Members |  Time  | Status |
 | :-----------------------: | :--------------: | :-----: | :----: | :----: |
 |      The Final Bout       | Waughroon Shrine |    3    | 3 min  |   ?    |
@@ -49,6 +57,8 @@
 | Treasure and Tribulations |   Balga's Dais   |    6    | 30 min |   ?    |
 
 ### Moon Orb (Level 60)
+
+60 Beastmen's Seals
 
 |          Name           |        Zone         | Members |  Time  | Status |
 | :---------------------: | :-----------------: | :-----: | :----: | :----: |
