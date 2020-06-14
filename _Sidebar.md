@@ -20,4 +20,4 @@
 * [SCNM](https://github.com/KujataReborn/KujataRebornSource/wiki/SCNM)
 
 **Other**
-* [Aptant NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Aptant-NMs)
+* [Synergy NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Synergy-NMs)
