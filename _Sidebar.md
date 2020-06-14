@@ -70,7 +70,7 @@ Battle Content
   * [Assault](https://github.com/KujataReborn/KujataRebornSource/wiki/Assault)
   * Nyzul Isle Investigation
   * [Salvage](https://github.com/KujataReborn/KujataRebornSource/wiki/Salvage)
-  * Einherjar
+  * [Einherjar](https://github.com/KujataReborn/KujataRebornSource/wiki/Einherjar)
   * [HNM](https://github.com/KujataReborn/KujataRebornSource/wiki/HNM#treasures-of-aht-urghan)
   * [ZNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ZNM)
   * Pankration
