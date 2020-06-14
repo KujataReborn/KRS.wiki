@@ -30,9 +30,9 @@
 * [Chains of Promathia](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Chains-of-Promathia)
 * [Treasures of Aht Urhgan](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Treasures-of-Aht-Urhgan)
 * [Wings of the Goddess](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Wings-of-the-Goddess)
-  * Bastok
-  * San d'Oria
-  * Windurst
+  * [Bastok](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Wings-of-the-Goddess-(Bastok))
+  * [San d'Oria](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Wings-of-the-Goddess-(Bastok))
+  * [Windurst](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Wings-of-the-Goddess-(Bastok))
 * Add-on Scenarios
   * A Crystalline Prophecy
   * A Moogle Kupo d'Etat
