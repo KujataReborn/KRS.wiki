@@ -3,9 +3,24 @@
 **Jobs**
 * [Warrior](https://github.com/KujataReborn/KujataRebornSource/wiki/Warrior)
 * [Monk](https://github.com/KujataReborn/KujataRebornSource/wiki/Monk)
+* White Mage
+* Black Mage
+* Red Mage
+* Thief
+* Paladin
+* Dark Knight
+* Beastmaster
+* Bard
+* Ranger
 * [Samurai](https://github.com/KujataReborn/KujataRebornSource/wiki/Samurai)
+* Ninja
+* Dragoon
+* Summoner
+* Blue Mage
 * [Corsair](https://github.com/KujataReborn/KujataRebornSource/wiki/Corsair)
+* Puppetmaster
 * [Dancer](https://github.com/KujataReborn/KujataRebornSource/wiki/Dancer)
+* Scholar
 
 **Missions**
 * [Bastok](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Bastok)
