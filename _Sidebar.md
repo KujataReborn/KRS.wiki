@@ -63,6 +63,7 @@ Battle Content
   * Limbus
   * Sea NMs
   * [ENM](https://github.com/KujataReborn/KujataRebornSource/wiki/ENM)
+  * [RSE Ammo NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/RSE-Ammo-NMs)
   * Brenner
 * Treasures of Aht Urghan
   * Besieged
