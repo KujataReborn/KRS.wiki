@@ -53,8 +53,8 @@ Battle Content
   * Dynamis
   * Sky NMs
   * HNM
-  * [KSNM](https://github.com/KujataReborn/KujataRebornSource/wiki/KSNM)
   * [BCNM](https://github.com/KujataReborn/KujataRebornSource/wiki/BCNM)
+  * [KSNM](https://github.com/KujataReborn/KujataRebornSource/wiki/KSNM)
   * Garrison
   * Ballista
 * Chains of Promathia
