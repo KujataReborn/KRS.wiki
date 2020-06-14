@@ -8,9 +8,9 @@
 * [Dancer](https://github.com/KujataReborn/KujataRebornSource/wiki/Dancer)
 
 **Missions**
-* Bastok
-* San d'Oria
-* Windurst
+* [Bastok](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Bastok)
+* [San d'Oria](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-San-d'Oria)
+* [Windurst](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Windurst)
 * Rise of the Zilart
 * Chains of Promathia
 * Treasures of Aht Urhgan
