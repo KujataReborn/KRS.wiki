@@ -72,7 +72,7 @@ Battle Content
   * Salvage
   * Einherjar
   * HNM
-  * ZNM
+  * [ZNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ZNM)
   * Pankration
   * [ISNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ISNM)
 * Wings of the Goddess
