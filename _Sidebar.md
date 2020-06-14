@@ -69,7 +69,7 @@ Battle Content
   * Besieged
   * [Assault](https://github.com/KujataReborn/KujataRebornSource/wiki/Assault)
   * Nyzul Isle Investigation
-  * Salvage
+  * [Salvage](https://github.com/KujataReborn/KujataRebornSource/wiki/Salvage)
   * Einherjar
   * [HNM](https://github.com/KujataReborn/KujataRebornSource/wiki/HNM#treasures-of-aht-urghan)
   * [ZNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ZNM)
