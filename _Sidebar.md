@@ -28,6 +28,7 @@
 * Outlands
 * Other
 * Aht Urhgan
+* Crystal War
 
 Battle Content
 * Base and Rise of the Zilart
