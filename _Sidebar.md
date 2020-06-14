@@ -26,7 +26,7 @@
 * [Bastok](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Bastok)
 * [San d'Oria](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-San-d'Oria)
 * [Windurst](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Windurst)
-* Rise of the Zilart
+* [Rise of the Zilart](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Rise-of-the-Zilart)
 * Chains of Promathia
 * Treasures of Aht Urhgan
 * Wings of the Goddess
