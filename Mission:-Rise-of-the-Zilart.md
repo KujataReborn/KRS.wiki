@@ -17,4 +17,7 @@
 |   15   |      The Sealed Shrine      |  Cutscene   |   ?    |
 |   16   |     The Celestial Nexus     | Battlefield |   ?    |
 |   17   |          Awakening          |  Cutscene   |   ?    |
+|   -    |       Storms of Fate        | Battlefield |   ?    |
+|   -    |     Shadows of Departed     |    Quest    |   ?    |
+|   -    |      Apocalypse Night       | Battlefield |   ?    |
 |   18   |       The Last Verse        | Conclusion  |   ?    |
