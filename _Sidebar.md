@@ -59,7 +59,7 @@ Battle Content
 * Chains of Promathia
   * Dynamis - Dreamland
   * Promyvion
-  * Limbus
+  * [Limbus](https://github.com/KujataReborn/KujataRebornSource/wiki/Limbus)
   * [HNM](https://github.com/KujataReborn/KujataRebornSource/wiki/HNM#chains-of-promathia)
   * [Sea NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Sea-NMs)
   * [ENM](https://github.com/KujataReborn/KujataRebornSource/wiki/ENM)
