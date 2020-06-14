@@ -51,7 +51,7 @@
 Battle Content
 * Base and Rise of the Zilart
   * Dynamis
-  * [Sky NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Sea-NMs)
+  * [Sky NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Sky-NMs)
   * HNM
   * [BCNM](https://github.com/KujataReborn/KujataRebornSource/wiki/BCNM)
   * [KSNM](https://github.com/KujataReborn/KujataRebornSource/wiki/KSNM)
@@ -61,7 +61,7 @@ Battle Content
   * Dynamis - Dreamland
   * Promyvion
   * Limbus
-  * Sea NMs
+  * [Sea NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Sea-NMs)
   * [ENM](https://github.com/KujataReborn/KujataRebornSource/wiki/ENM)
   * [RSE Ammo NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/RSE-Ammo-NMs)
   * Brenner
