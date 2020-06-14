@@ -51,7 +51,7 @@
 Battle Content
 * Base and Rise of the Zilart
   * Dynamis
-  * Sky NMs
+  * [Sky NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Sea-NMs)
   * HNM
   * [BCNM](https://github.com/KujataReborn/KujataRebornSource/wiki/BCNM)
   * [KSNM](https://github.com/KujataReborn/KujataRebornSource/wiki/KSNM)
