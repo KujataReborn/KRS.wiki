@@ -52,7 +52,6 @@ Battle Content
 * Base and Rise of the Zilart
   * Dynamis
   * [Sky NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Sky-NMs)
-  * HNM
   * [BCNM](https://github.com/KujataReborn/KujataRebornSource/wiki/BCNM)
   * [KSNM](https://github.com/KujataReborn/KujataRebornSource/wiki/KSNM)
   * Garrison
@@ -61,6 +60,7 @@ Battle Content
   * Dynamis - Dreamland
   * Promyvion
   * Limbus
+  * [HNM](https://github.com/KujataReborn/KujataRebornSource/wiki/HNM#chains-of-promathia)
   * [Sea NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Sea-NMs)
   * [ENM](https://github.com/KujataReborn/KujataRebornSource/wiki/ENM)
   * [RSE Ammo NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/RSE-Ammo-NMs)
@@ -71,14 +71,14 @@ Battle Content
   * Nyzul Isle Investigation
   * Salvage
   * Einherjar
-  * HNM
+  * [HNM](https://github.com/KujataReborn/KujataRebornSource/wiki/HNM#treasures-of-aht-urghan)
   * [ZNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ZNM)
   * Pankration
   * [ISNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ISNM)
 * Wings of the Goddess
   * Campaign Battles
   * Campaign Operations
-  * HNM
+  * [HNM](https://github.com/KujataReborn/KujataRebornSource/wiki/HNM#wings-of-the-goddess)
   * [ANNM](https://github.com/KujataReborn/KujataRebornSource/wiki/ANNM)
   * [SCNM](https://github.com/KujataReborn/KujataRebornSource/wiki/SCNM)
   * [Lyft NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Lyft-NMs)
