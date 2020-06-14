@@ -41,3 +41,13 @@
 |      Venomfang       |           Mamook           |  Tachus   |   Pera    |   ?    |
 |       Warabouc       |     Vunkerl Inlet (S)      |   Geoc    |   Aecus   |   ?    |
 |    Zmey Gorynych     |       Cape Teriggan        |  Primus   |   Durus   |   ?    |
+
+### Formor Kings
+
+|    Name    |   Race   |            Zone            |            Weapon            | Status |
+| :--------: | :------: | :------------------------: | :--------------------------: | :----: |
+| Buarainech |  Elvaan  |    Garlaige Citadel (S)    |    Blunt Lance (Sarissa)     |   ?    |
+|   Elatha   |  Galka   |    Garlaige Citadel (S)    |   Dull Claymore (Galatyn)    |   ?    |
+|   Ethniu   |  Mithra  | The Eldieme Necropolis (S) |  Edgeless Knife (Machismo)   |   ?    |
+|    Lugh    |   Hume   |     Crawler's Nest (S)     | Chipped Scimitar (Concordia) |   ?    |
+|   Tethra   | Tarutaru | The Eldieme Necropolis (S) |   Cracked Staff (Majestas)   |   ?    |
