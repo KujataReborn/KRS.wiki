@@ -20,4 +20,5 @@
 * [SCNM](https://github.com/KujataReborn/KujataRebornSource/wiki/SCNM)
 
 **Other**
+* [Lyft NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Lyft-NMs)
 * [Synergy NMs](https://github.com/KujataReborn/KujataRebornSource/wiki/Synergy-NMs)
