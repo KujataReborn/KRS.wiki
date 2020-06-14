@@ -29,7 +29,10 @@
 * [Rise of the Zilart](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Rise-of-the-Zilart)
 * [Chains of Promathia](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Chains-of-Promathia)
 * [Treasures of Aht Urhgan](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Treasures-of-Aht-Urhgan)
-* Wings of the Goddess
+* [Wings of the Goddess](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Wings-of-the-Goddess)
+  * Bastok
+  * San d'Oria
+  * Windurst
 * Add-on Scenarios
   * A Crystalline Prophecy
   * A Moogle Kupo d'Etat
