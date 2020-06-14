@@ -67,7 +67,7 @@ Battle Content
   * Brenner
 * Treasures of Aht Urghan
   * Besieged
-  * Assault
+  * [Assault](https://github.com/KujataReborn/KujataRebornSource/wiki/Assault)
   * Nyzul Isle Investigation
   * Salvage
   * Einherjar
