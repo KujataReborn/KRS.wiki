@@ -5,7 +5,7 @@
 * [Monk](https://github.com/KujataReborn/KujataRebornSource/wiki/Monk)
 * [White Mage](https://github.com/KujataReborn/KujataRebornSource/wiki/White-Mage)
 * [Black Mage](https://github.com/KujataReborn/KujataRebornSource/wiki/Black-Mage)
-* Red Mage
+* [Red Mage](https://github.com/KujataReborn/KujataRebornSource/wiki/Red-Mage)
 * Thief
 * Paladin
 * Dark Knight
