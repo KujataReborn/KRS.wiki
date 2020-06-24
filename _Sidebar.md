@@ -4,7 +4,7 @@
 * [Warrior](https://github.com/KujataReborn/KujataRebornSource/wiki/Warrior)
 * [Monk](https://github.com/KujataReborn/KujataRebornSource/wiki/Monk)
 * [White Mage](https://github.com/KujataReborn/KujataRebornSource/wiki/White-Mage)
-* Black Mage
+* [Black Mage](https://github.com/KujataReborn/KujataRebornSource/wiki/Black-Mage)
 * Red Mage
 * Thief
 * Paladin
