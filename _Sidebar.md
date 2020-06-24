@@ -3,7 +3,7 @@
 **Jobs**
 * [Warrior](https://github.com/KujataReborn/KujataRebornSource/wiki/Warrior)
 * [Monk](https://github.com/KujataReborn/KujataRebornSource/wiki/Monk)
-* White Mage
+* [White Mage](https://github.com/KujataReborn/KujataRebornSource/wiki/White-Mage)
 * Black Mage
 * Red Mage
 * Thief
