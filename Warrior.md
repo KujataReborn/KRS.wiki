@@ -1,5 +1,3 @@
-# Warrior
-
 ## Job Abilities
 
 |  Level  |        Name        |
