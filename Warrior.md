@@ -66,8 +66,8 @@
 | Level |    Artifact Set    | Level |     Relic Set      |   Type    |  Weapon   |
 | :---: | :----------------: | :---: | :----------------: | :-------: | :-------: |
 | *40*  |    *Razor Axe*     | *70*  | *Warrior's Stone*  |   Relic   |  Bravura  |
-|  52   | Fighter's Calligae |  71   | Warrior's Calligae | Ragnarok  | Ragnarok  |
-|  54   | Fighter's Mufflers |  72   | Warrior's Mufflers | Conqueror | Conqueror |
+|  52   | Fighter's Calligae |  71   | Warrior's Calligae |   Relic   | Ragnarok  |
+|  54   | Fighter's Mufflers |  72   | Warrior's Mufflers |  Mythic   | Conqueror |
 |  56   |   Fighter's Mask   |  73   |   Warrior's Mask   |     -     |     -     |
 |  58   | Fighter's Cuisses  |  74   | Warrior's Cuisses  |     -     |     -     |
 |  60   |  Fighter's Lorica  |  75   |  Warrior's Lorica  |     -     |     -     |
