@@ -10,7 +10,7 @@
 * [Paladin](https://github.com/KujataReborn/KujataRebornSource/wiki/Paladin)
 * [Dark Knight](https://github.com/KujataReborn/KujataRebornSource/wiki/Dark-Knight)
 * [Beastmaster](https://github.com/KujataReborn/KujataRebornSource/wiki/Beastmaster)
-* Bard
+* [Bard](https://github.com/KujataReborn/KujataRebornSource/wiki/Bard)
 * Ranger
 * [Samurai](https://github.com/KujataReborn/KujataRebornSource/wiki/Samurai)
 * Ninja
