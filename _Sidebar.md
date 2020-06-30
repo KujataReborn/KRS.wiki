@@ -8,7 +8,7 @@
 * [Red Mage](https://github.com/KujataReborn/KujataRebornSource/wiki/Red-Mage)
 * Thief
 * [Paladin](https://github.com/KujataReborn/KujataRebornSource/wiki/Paladin)
-* Dark Knight
+* [Dark Knight](https://github.com/KujataReborn/KujataRebornSource/wiki/Dark-Knight)
 * Beastmaster
 * Bard
 * Ranger
