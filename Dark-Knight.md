@@ -84,7 +84,7 @@
 | :---: | :-------------: | :---: | :-------------: | :---: | :----------------: |
 | *43*  | *Raven Scythe*  | *70*  |  *Abyss Cape*   |  75   | Apocalypse (Relic) |
 |  52   | Chaos Sollerets |  71   | Abyss Sollerets |  75   |  Ragnarok (Relic)  |
-|  54   | Chaos Gauntlets |  72   | Abyss Gauntlets |  75   | Liberator (Relic)  |
+|  54   | Chaos Gauntlets |  72   | Abyss Gauntlets |  75   | Liberator (Mythic) |
 |  56   | Chaos Flanchard |  73   | Abyss Flanchard |   -   |         -          |
 |  58   |  Chaos Cuirass  |  74   |  Abyss Cuirass  |   -   |         -          |
 |  60   | Chaos Burgeonet |  75   | Abyss Burgeonet |   -   |         -          |
