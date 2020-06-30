@@ -9,7 +9,7 @@
 * Thief
 * [Paladin](https://github.com/KujataReborn/KujataRebornSource/wiki/Paladin)
 * [Dark Knight](https://github.com/KujataReborn/KujataRebornSource/wiki/Dark-Knight)
-* Beastmaster
+* [Beastmaster](https://github.com/KujataReborn/KujataRebornSource/wiki/Beastmaster)
 * Bard
 * Ranger
 * [Samurai](https://github.com/KujataReborn/KujataRebornSource/wiki/Samurai)
