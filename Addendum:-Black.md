@@ -1,7 +1,7 @@
 Allows access to additional Black Magic spells while using Dark Arts.
 
 - **Obtained:** [Scholar](https://github.com/KujataReborn/KujataRebornSource/wiki/Scholar) Level 30
-- **Recast Time:** Stratagem Charge
+- **Recast Time:** 1 Stratagem Charge
 - **Duration:** 02:00:00
 - **Enmity:** **CE** 1 / **VE** 80
 - **Notes:**
