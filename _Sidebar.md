@@ -20,7 +20,7 @@
 * [Corsair](https://github.com/KujataReborn/KujataRebornSource/wiki/Corsair)
 * Puppetmaster
 * [Dancer](https://github.com/KujataReborn/KujataRebornSource/wiki/Dancer)
-* Scholar
+* [Scholar](https://github.com/KujataReborn/KujataRebornSource/wiki/Scholar)
 
 **Missions**
 * [Bastok](https://github.com/KujataReborn/KujataRebornSource/wiki/Mission:-Bastok)
