@@ -16,13 +16,13 @@
 
 |  Level  | White Grimoire  |  Level  | Black Grimoire  |
 | :-----: | :-------------: | :-----: | :-------------: |
-|   10    | [Penury](https://github.com/KujataReborn/KujataRebornSource/wiki/Penury)             |   10    |    Parsimony    |
-|   10    | Addendum: White |   25    |    Alacrity     |
-|   25    | [Celerity](https://github.com/KujataReborn/KujataRebornSource/wiki/Celerity)         |   30    | Addendum: Black |
-|   40    | [Accession](https://github.com/KujataReborn/KujataRebornSource/wiki/Accession)       |   40    |  Manifestation  |
-|   55    | [Rapture](https://github.com/KujataReborn/KujataRebornSource/wiki/Rapture)           |   55    |   Ebullience    |
-| *Merit* | [*Altruism*](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility)    | *Merit* | *Focalization*  |
-| *Merit* | [*Tranquility*](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility) | *Merit* |  *Equanimity*   |
+|   10    | [Penury](https://github.com/KujataReborn/KujataRebornSource/wiki/Penury)                   |   10    |    Parsimony    |
+|   10    | [Addendum: White](https://github.com/KujataReborn/KujataRebornSource/wiki/Addendum:-White) |   25    |    Alacrity     |
+|   25    | [Celerity](https://github.com/KujataReborn/KujataRebornSource/wiki/Celerity)               |   30    | Addendum: Black |
+|   40    | [Accession](https://github.com/KujataReborn/KujataRebornSource/wiki/Accession)             |   40    |  Manifestation  |
+|   55    | [Rapture](https://github.com/KujataReborn/KujataRebornSource/wiki/Rapture)                 |   55    |   Ebullience    |
+| *Merit* | [*Altruism*](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility)          | *Merit* | *Focalization*  |
+| *Merit* | [*Tranquility*](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility)       | *Merit* |  *Equanimity*   |
 
 | Level | Charges | Recharge Time |
 | :---: | :-----: | :-----------: |
