@@ -1,4 +1,4 @@
-Reduces the MP cost of your next white magic spell by 50%.
+Reduces the MP cost of your next White Magic spell by 50%.
 
 - **Obtained:** [Scholar](https://github.com/KujataReborn/KujataRebornSource/wiki/Scholar) Level 10
 - **Recast Time:** Stratagem Charge
