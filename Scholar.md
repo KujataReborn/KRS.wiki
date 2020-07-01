@@ -16,13 +16,13 @@
 
 |  Level  | White Grimoire  |  Level  | Black Grimoire  |
 | :-----: | :-------------: | :-----: | :-------------: |
-|   10    | [Penury](https://github.com/KujataReborn/KujataRebornSource/wiki/Penury)                   |   10    |    Parsimony    |
-|   10    | [Addendum: White](https://github.com/KujataReborn/KujataRebornSource/wiki/Addendum:-White) |   25    |    Alacrity     |
-|   25    | [Celerity](https://github.com/KujataReborn/KujataRebornSource/wiki/Celerity)               |   30    | Addendum: Black |
-|   40    | [Accession](https://github.com/KujataReborn/KujataRebornSource/wiki/Accession)             |   40    |  Manifestation  |
-|   55    | [Rapture](https://github.com/KujataReborn/KujataRebornSource/wiki/Rapture)                 |   55    |   Ebullience    |
-| *Merit* | [*Altruism*](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility)          | *Merit* | *Focalization*  |
-| *Merit* | [*Tranquility*](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility)       | *Merit* |  *Equanimity*   |
+|   10    | [Penury](https://github.com/KujataReborn/KujataRebornSource/wiki/Penury)                   |   10    | [Parsimony](https://github.com/KujataReborn/KujataRebornSource/wiki/Parsimony)|
+|   10    | [Addendum: White](https://github.com/KujataReborn/KujataRebornSource/wiki/Addendum:-White) |   25    | [Alacrity](https://github.com/KujataReborn/KujataRebornSource/wiki/Alacrity)|
+|   25    | [Celerity](https://github.com/KujataReborn/KujataRebornSource/wiki/Celerity)               |   30    | [Addendum: Black](https://github.com/KujataReborn/KujataRebornSource/wiki/Addendum:-Black) |
+|   40    | [Accession](https://github.com/KujataReborn/KujataRebornSource/wiki/Accession)             |   40    | [Manifestation](https://github.com/KujataReborn/KujataRebornSource/wiki/Manifestation) |
+|   55    | [Rapture](https://github.com/KujataReborn/KujataRebornSource/wiki/Rapture)                 |   55    | [Ebullience](https://github.com/KujataReborn/KujataRebornSource/wiki/Ebullience) |
+| *Merit* | [*Altruism*](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility)          | *Merit* | [*Focalization*](https://github.com/KujataReborn/KujataRebornSource/wiki/Focalization) |
+| *Merit* | [*Tranquility*](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility)       | *Merit* | [*Equanimity*](https://github.com/KujataReborn/KujataRebornSource/wiki/Equanimity) |
 
 | Level | Charges | Recharge Time |
 | :---: | :-----: | :-----------: |
@@ -122,10 +122,10 @@
 
 |        Group 1         |    Group 2    |
 | :--------------------: | :-----------: |
-|    Grimoire Recast     |   Altruism    |
-| Modus Veritas Duration | Focalization  |
-| Helix Magic Acc./Atk.  |  Tranquility  |
-|    Max Sublimation     |  Equanimity   |
+|    Grimoire Recast     | [Altruism](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility) |
+| Modus Veritas Duration | [Focalization](https://github.com/KujataReborn/KujataRebornSource/wiki/Focalization) |
+| Helix Magic Acc./Atk.  | [Tranquility](https://github.com/KujataReborn/KujataRebornSource/wiki/Tranquility) |
+|    Max Sublimation     | [Equanimity](https://github.com/KujataReborn/KujataRebornSource/wiki/Equanimity) |
 |           -            | Enlightenment |
 |           -            |  Stormsurge   |
 
