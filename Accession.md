@@ -1,7 +1,7 @@
 Extends the effect of your next healing or enhancing white magic spell to party members within range. MP cost and casting time are doubled.
 
 - **Obtained:** [Scholar](https://github.com/KujataReborn/KujataRebornSource/wiki/Scholar) Level 40
-- **Recast Time:** Stratagem Charge
+- **Recast Time:** 1 Stratagem Charge
 - **Duration:** 1 (compatible) White Magic spell or 60 seconds, whichever occurs first.
 - **Enmity:** **CE** 1 / **VE** 80
 - **Notes:**
