@@ -15,7 +15,7 @@
 * [Samurai](https://github.com/KujataReborn/KujataRebornSource/wiki/Samurai)
 * [Ninja](https://github.com/KujataReborn/KujataRebornSource/wiki/Ninja)
 * [Dragoon](https://github.com/KujataReborn/KujataRebornSource/wiki/Dragoon)
-* Summoner
+* [Summoner](https://github.com/KujataReborn/KujataRebornSource/wiki/Summoner)
 * Blue Mage
 * [Corsair](https://github.com/KujataReborn/KujataRebornSource/wiki/Corsair)
 * Puppetmaster
