@@ -13,7 +13,7 @@
 * [Bard](https://github.com/KujataReborn/KujataRebornSource/wiki/Bard)
 * Ranger
 * [Samurai](https://github.com/KujataReborn/KujataRebornSource/wiki/Samurai)
-* Ninja
+* [Ninja](https://github.com/KujataReborn/KujataRebornSource/wiki/Ninja)
 * Dragoon
 * Summoner
 * Blue Mage
