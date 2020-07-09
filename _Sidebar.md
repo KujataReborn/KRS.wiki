@@ -14,7 +14,7 @@
 * Ranger
 * [Samurai](https://github.com/KujataReborn/KujataRebornSource/wiki/Samurai)
 * [Ninja](https://github.com/KujataReborn/KujataRebornSource/wiki/Ninja)
-* Dragoon
+* [Dragoon](https://github.com/KujataReborn/KujataRebornSource/wiki/Dragoon)
 * Summoner
 * Blue Mage
 * [Corsair](https://github.com/KujataReborn/KujataRebornSource/wiki/Corsair)
