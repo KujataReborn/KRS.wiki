@@ -16,7 +16,7 @@
 * [Ninja](https://github.com/KujataReborn/KujataRebornSource/wiki/Ninja)
 * [Dragoon](https://github.com/KujataReborn/KujataRebornSource/wiki/Dragoon)
 * [Summoner](https://github.com/KujataReborn/KujataRebornSource/wiki/Summoner)
-* Blue Mage
+* [Blue Mage](https://github.com/KujataReborn/KujataRebornSource/wiki/Blue-Mage)
 * [Corsair](https://github.com/KujataReborn/KujataRebornSource/wiki/Corsair)
 * Puppetmaster
 * [Dancer](https://github.com/KujataReborn/KujataRebornSource/wiki/Dancer)
